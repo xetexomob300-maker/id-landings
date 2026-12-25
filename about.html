@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.png">
 <title>Tentang kami</title>
 <style>
   * { margin:0; padding:0; box-sizing:border-box; }
@@ -12,12 +13,16 @@
   h2 { font-size:18px; margin:18px 0 8px; }
   p { margin-bottom:10px; color:#3a4149; }
   a.back { display:inline-block; margin-top:24px; color:#1a7f4e; }
+  .wrap{overflow-wrap:anywhere}
+  a:focus-visible{outline:3px solid #185ecd;outline-offset:3px}
+  .card,.grid>*{min-width:0}
+  @media(max-width:480px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.card{padding:10px}.wrap{padding:18px 12px}.btn{line-height:1.35}}
 </style>
 </head>
 <body>
 <div class="wrap">
   <h1>Tentang kami</h1>
-  <p>Kami adalah toko resmi produsen: kami menjual produk asli secara langsung, tanpa perantara dan tanpa tiruan.</p><p>Setiap pesanan dikonfirmasi lewat telepon dan dibayar hanya saat paket diterima — tanpa pembayaran di muka.</p><p>Jika Anda memiliki pertanyaan tentang produk, pengiriman, atau pesanan, hubungi kami: kami membalas dalam satu hari kerja.</p>
+  <p>Kami meneruskan permintaan Anda kepada mitra agar mereka dapat menelepon Anda mengenai pesanan.</p><p>Saat ditelepon, periksa jumlah produk, harga total, dan cara pembayaran.</p><p>Periksa biaya dan perkiraan waktu pengiriman sebelum mengonfirmasi pesanan.</p><p><a href="/kontakt.html">Kontak</a></p>
   <a class="back" href="/">← Kembali ke halaman utama</a>
 </div>
 </body>
